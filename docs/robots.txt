@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sebastian20082007-cmd.github.io/survival-uploads/sitemap.xml
