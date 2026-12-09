@@ -18,4 +18,6 @@ h3{font:700 19px system-ui,sans-serif}.lead{font-size:19px;color:var(--muted)}
 .final b{font-size:26px;margin:0 6px}.final span{display:block}
 .gear{background:var(--card);border-radius:10px;padding:16px 20px;margin:24px 0}.gear h2{margin-top:0}
 .gear ul{padding-left:20px;margin:.4em 0}.gear small,.note{color:var(--muted);font:13px system-ui,sans-serif}
+nav a{margin-left:14px;white-space:nowrap}.shop h2{margin-top:1.4em}.shop .gear li{margin:.35em 0}.shop .why{color:var(--muted);font:14px system-ui,sans-serif}
+.cta{background:var(--card);border:1px solid var(--acc);border-radius:10px;padding:14px 18px;margin:20px 0;font:600 16px system-ui,sans-serif}
 footer{max-width:760px;margin:30px auto;padding:20px;border-top:1px solid #2e271e;color:var(--muted);font:13px/1.5 system-ui,sans-serif}
