@@ -41,4 +41,5 @@ h2{font-size:22px;margin:1.2em 0 .3em}
 .how{padding:14px 20px;margin-top:28px}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}.reveal.on{opacity:1;transform:none}
 footer{max-width:800px;margin:30px auto;padding:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.more{margin:28px 0}.more h2,.picks{font-size:22px;margin:28px 0 10px}.more h3{font-size:17px;margin:16px 0 4px}.more p,.more li{line-height:1.7}.more ul{padding-left:20px}.rel{list-style:none;padding:0}.rel li{margin:8px 0}.rel a{color:inherit}.crumbs{font-size:13px;opacity:.75;margin-bottom:6px}.crumbs a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
